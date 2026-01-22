@@ -29,7 +29,7 @@
 - Magazines
 - MuzzleEffects
 
-- Each of these will need a proxy to be applied properly on a weapon. Even if you don't intend to add them yourself, mods should always be made with others in mind. Others may wish to add a scope or suppressor to your weapon and giving them the ability to so make you a better modder over all <a:catbug_nod:1187497961027022999> 
+- Each of these will need a proxy to be applied properly on a weapon. Even if you don't intend to add them yourself, mods should always be made with others in mind. Others may wish to add a scope or suppressor to your weapon and giving them the ability to so make you a better modder over all
 
 **Pointer proxies are odd, they need to be rotated on the x-axis by 270 degrees and then adjusted that way. don't ask its better if you don't**
 
@@ -42,3 +42,7 @@
 5. MuzzleFlash proxy (typically yoinked from JLTS thanks clock)
 6. Pointer Proxy (Remember its rotated along the X-axis. Think about how the laser sight on the side of the gun is put on sideways, this is how the side ways works)
 <img width="1442" height="1101" alt="image" src="https://github.com/user-attachments/assets/7ad116e5-456d-4758-b7a8-5cdc309049ab" />
+
+### How do I add proxies?
+- In blender, you can add a proxy like any other object with the same keybind.
+- With your resolution lod selected, hit `shift + a` and the following menu will appear. At the very bottom you will see an option for `arma-3 proxy`

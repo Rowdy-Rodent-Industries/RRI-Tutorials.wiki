@@ -12,7 +12,7 @@
 <img width="224" height="491" alt="image" src="https://github.com/user-attachments/assets/4127ebbe-b6a2-4a78-812a-2920dfa4ef64" />
 
 
-##Fire Geometry Lod
+## Fire Geometry Lod
 - This lod defines how a model interacts specifically with bullets and other projectiles. Take this as your hit box in elden ring, were this lod is, it can be hit. 
 
 - Now in simple cases you have no need for a seperate fire geo than a regular geo. This goes to the complexity of your model. For example, Lets say you have the barricade below. A regular geo lod may just be around 4-5 boxes to cover the whole barricade and move on. A fire geo specifically would be around 7 boxes, to allow bullets to pass through the holes but not the rest of the model. This is the big difference between a Fire GEO and a regular GEO. 

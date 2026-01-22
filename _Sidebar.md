@@ -15,3 +15,4 @@
 ## Importing
 - [General](general)
 - [Resolution Lod](res-lod)
+- [Geometry Lod](geo-lod)

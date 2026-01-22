@@ -1,9 +1,9 @@
-#Geometry Lods
+# Geometry Lods
 - ``Geo Lods`` are how models affect other models. When you shoot something, your hitting a geo lod. When you walk on something. your walking on a Geo Lod. These lods hold the physical interactons of the world. There are different types of geo lods and depending on the complexity of the model depends on the needs of each LOD.
 
 - Now to start, I need to explain two things, 1) I failed geometry in college so this will be so chatgpt'd in many areas. 2) Geo Lods need to be completely convex. They should be simple shapes with no open faces. Ideally geo lods are a bunch of squares and rectangles put together. There are no curves or open faces or fancy parts in a geo lod. A geo lod is simple, remember that. 
 
-##Base GEO Lods
+## Base GEO Lods
 - Geo lods build on each other. Technically there are 5 types of Geo lods, however if you don't have 1 or 2, arma will assume the information from your base GEO lod applies to the rest. You can do simple GEO lods for things like a cube, or maybe a weapon, but as things get more difficult, thus the needs for more geo lods. GEO lods should always include the property``autocenter=0``. This will position the geo lods properly. 
 
 - Geo lods will also include the "weight information" of the model. Now this doesn't mean weight painting but weight en mass. When you drop the model on the ground in needs some level of weight and this is where it get's it from. Clocks tools makes this super simple *I'd kiss clock for his blender tools and you should too**. 

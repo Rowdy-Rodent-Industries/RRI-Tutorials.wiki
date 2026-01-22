@@ -1,0 +1,4 @@
+#Resolution Lods
+- Resolution lods are the physical lods you see. These lods will hold arguably the most information, as they include the proxies and textures that affect how things sit on the model and look. Typically there are multiple Resolution Lods per model, and with each res lod the model will get more and more simplistic(Typically this is just done with a decimate modifier). This is to allow the engine to scale down the model to either the players graphics settings or scale for distance so that you aren't having to render 4k models the entire time. 
+
+- Resolution lods include information like Selections and vetex groups. These vertex groups will define things like texture selections, as well as bones of the model. For example in the image below I have Camo1, Camo2, and Trigger. Camo1 and Camo2 define texture selections, and hold different parts of the model. Trigger is the entire trigger selection, which will be defined as a bone in the model.cfg.

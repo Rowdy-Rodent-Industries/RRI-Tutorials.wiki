@@ -5,7 +5,7 @@
 ## PBOs
 - PBOs are the files arma reads. When you work with mods, and ready to either test or publish them, you have to "build" your folders into PBOs. There are three types of building software you can use, the following links will take you to the big three
 
-Addon Builder
+[Addon Breaker](addon-breaker)
 
 Mikeros Modding Tools
 

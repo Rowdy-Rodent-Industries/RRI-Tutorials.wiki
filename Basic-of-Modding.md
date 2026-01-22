@@ -1,5 +1,5 @@
 # Mod Structures
-- Mods can be structure in many ways, however ace has set the precendent on how to set it up. All of the tutorials on this page are under the assumption that your following that format, but most information can be applied to other forms.
+- Mods can be structure in many ways, however ace has set the precendent on how to set it up. All of the tutorials on this page are under the assumption that your following that format and building with hemtt, but most information can be applied to other forms.
 - The following will break down what you need to know
 
 ## PBOs

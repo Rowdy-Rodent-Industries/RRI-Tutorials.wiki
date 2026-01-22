@@ -1,0 +1,1 @@
+Addon breaker is the bohemia provided building software. It builds one folder at a time, and only warns you of issues when you go to open the game. It is incredibly simple and very hard to build with. It is the biggest reccomendation to not work with this

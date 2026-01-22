@@ -39,10 +39,16 @@
 2. Scope Proxy
 3. Under barrel Proxy
 4. Suppressor Proxy
-5. MuzzleFlash proxy (typically yoinked from JLTS thanks clock)
+5. MuzzleFlash proxy
 6. Pointer Proxy (Remember its rotated along the X-axis. Think about how the laser sight on the side of the gun is put on sideways, this is how the side ways works)
 <img width="1442" height="1101" alt="image" src="https://github.com/user-attachments/assets/7ad116e5-456d-4758-b7a8-5cdc309049ab" />
 
 ### How do I add proxies?
 - In blender, you can add a proxy like any other object with the same keybind.
 - With your resolution lod selected, hit `shift + a` and the following menu will appear. At the very bottom you will see an option for `arma-3 proxy`
+<img width="393" height="481" alt="image" src="https://github.com/user-attachments/assets/1eff3d71-dd79-4545-be4a-40269790afdc" />
+
+- Once you had added a proxy and selected it, on the right side in the `materials` tab, you will see a new option called `Proxy Properties`.
+- In the clipboard on the left side, it will provide all the default proxies listed above except for muzzleflash.
+- For a muzzleflash, you will need to input the path to the muzzleflash P3D in the proxy to get it to properly function
+<img width="715" height="213" alt="image" src="https://github.com/user-attachments/assets/26d1c839-cbdd-41cc-9201-7ff2e1dcfe06" />

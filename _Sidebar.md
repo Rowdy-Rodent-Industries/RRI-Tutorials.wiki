@@ -11,8 +11,3 @@
 - [Addon Breaker](addon-breaker)
 - [Mikeros Modding Tools](Mikeros)
 - [HEMTT](hemtt)
-
-## Advanced
-- [Scripting](Scripting)
-- [Troubleshooting](Troubleshooting)
-- [FAQ](FAQ)

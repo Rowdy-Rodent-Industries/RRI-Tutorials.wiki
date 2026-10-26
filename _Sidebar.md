@@ -1,20 +1,19 @@
-# 📚 Modding Tutorials
+### 🛡️ RRI TEXTURE TEAM
 
-## Overview
-- [Home](Home)
+**START HERE**
+- [🏠 Home](/)
+- [📘 Team Orientation](orientation)
+- [📋 Claim & Submit](how-to-claim)
 
-## Basics of Modding
-- [Basic of Modding](Basic-of-Modding)
+**STANDARDS**
+- [⚖️ Texture Rules](texture-rules)
+- [🏷️ Naming Reference](texture-name-system)
 
+**TUTORIALS**
+- [🎨 2D Texturing · GIMP](how-to-2d-texture)
+- [🧊 3D Texturing · Painter](how-to-3d-texture)
+- [🎮 Test in Arma 3](uploading-textures-into-arma)
 
-## Building Softwares
-- [Addon Breaker](addon-breaker)
-- [Mikeros Modding Tools](Mikeros)
-- [HEMTT](hemtt)
+---
 
-## Importing
-- [General](general)
-- [Resolution Lod](res-lod)
-- [View Lod](view-lod)
-- [Geometry Lod](geo-lod)
-- [Memory Lod](mem-lod)
+[↗ RRI on GitHub](https://github.com/Rowdy-Rodent-Industries)
